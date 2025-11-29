@@ -74,7 +74,6 @@ jobs:
             release/*.tar.gz
             release/SHA256SUMS.txt
           draft: false
-          prerelease: false
+          prerelease: true
           generate_release_notes: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
