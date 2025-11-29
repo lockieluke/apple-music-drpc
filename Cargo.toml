@@ -1,0 +1,13 @@
+[package]
+name = "apple-music-drpc"
+description = "A modern, high-performance Discord RPC Client for Apple Music on macOS"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+apple-music = "0.11.5"
+discord-presence = { version = "1.6.0", features = ["activity_type"] }
+reqwest = { version = "0.12", features = ["blocking", "json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+urlencoding = "2.1"
